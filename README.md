@@ -1,5 +1,9 @@
 ## Hi there 👋
 
+- 🔭 I’m currently working on Inception project from 42
+- 🌱 I’m currently learning Docekr
+- 📫 How to reach me: franciscofigueiredo2580@gmail.com | [LinkedIn](https://www.linkedin.com/in/franciscotbpfigueiredo)
+
 <!--
 **FTBPF/FTBPF** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
