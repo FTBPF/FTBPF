@@ -1,7 +1,7 @@
 ## Hi there 👋
 
 - 🔭 I’m currently working on Inception project from 42
-- 🌱 I’m currently learning Docekr
+- 🌱 I’m currently learning Docker
 - 📫 How to reach me: franciscofigueiredo2580@gmail.com | [LinkedIn](https://www.linkedin.com/in/franciscotbpfigueiredo)
 
 <!--
