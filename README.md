@@ -1,6 +1,7 @@
 ## Hi there 👋
 
-- 🌱 I’m currently learning Python and Pandas
+- 🌱 I’m currently learning SQL
+- 🔭 I’m currently working on [Shop-Stack](https://github.com/FTBPF/shop-stack)
 - 📫 How to reach me: franciscofigueiredo2580@gmail.com | [LinkedIn](https://www.linkedin.com/in/franciscotbpfigueiredo)
 
 <!--
